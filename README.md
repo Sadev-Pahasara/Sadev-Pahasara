@@ -7,22 +7,22 @@
 <div align="center">
 
 <a href="https://github.com/Sadev-Pahasara">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2A1A0E,50:6B3216,100:D4621A&height=260&section=header&text=SADEV%20PAHASARA&fontSize=56&fontColor=FEF3E2&fontAlignY=36&desc=FULL%20STACK%20DEVELOPER%20%20%E2%80%A2%20%20UI%2FUX%20DESIGNER%20%20%E2%80%A2%20%20GAME%20DEVELOPER&descAlignY=58&descSize=13&animation=fadeIn" alt="Sadev Pahasara"/>
+  <img width="100%" src="src/ezo.gif" alt="Sadev Pahasara Animated Header"/>
 </a>
 
 <br>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=F4AE52&center=true&vCenter=true&width=760&lines=Full+Stack+Developer;UI%2FUX+Designer;Game+Developer;Software+Engineering+Student;Building+Modern+Digital+Experiences;Turning+Ideas+Into+Real+Applications;Learning+Today.+Engineering+Tomorrow." alt="Animated introduction"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=FFFFFF&center=true&vCenter=true&width=760&lines=Full+Stack+Developer;UI%2FUX+Designer;Game+Developer;Software+Engineering+Student;Building+Modern+Digital+Experiences;Turning+Ideas+Into+Real+Applications;Learning+Today.+Engineering+Tomorrow." alt="Animated introduction"/>
 
 <br><br>
 
 <a href="https://github.com/Sadev-Pahasara">
-  <img src="https://img.shields.io/badge/GITHUB-2A1A0E?style=for-the-badge&logo=github&logoColor=F4AE52" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub"/>
 </a>
 <a href="https://github.com/Sadev-Pahasara?tab=repositories">
-  <img src="https://img.shields.io/badge/EXPLORE%20PROJECTS-D4621A?style=for-the-badge&logo=github&logoColor=FEF3E2" alt="Explore Projects"/>
+  <img src="https://img.shields.io/badge/EXPLORE%20PROJECTS-FFFFFF?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Explore Projects"/>
 </a>
-<img src="https://komarev.com/ghpvc/?username=Sadev-Pahasara&label=PROFILE%20VIEWS&color=D4621A&style=for-the-badge" alt="Profile Views"/>
+<img src="https://komarev.com/ghpvc/?username=Sadev-Pahasara&label=PROFILE%20VIEWS&color=FFFFFF&style=for-the-badge" alt="Profile Views"/>
 
 <br><br>
 
@@ -32,9 +32,9 @@
 
 <br>
 
-<img src="https://img.shields.io/badge/BASED%20IN-SRI%20LANKA-6B3216?style=flat-square&labelColor=2A1A0E" alt="Based in Sri Lanka"/>
-<img src="https://img.shields.io/badge/FOCUS-SOFTWARE%20ENGINEERING-D4621A?style=flat-square&labelColor=2A1A0E" alt="Software Engineering"/>
-<img src="https://img.shields.io/badge/MINDSET-ALWAYS%20BUILDING-F4AE52?style=flat-square&labelColor=2A1A0E" alt="Always Building"/>
+<img src="https://img.shields.io/badge/BASED%20IN-SRI%20LANKA-161616?style=flat-square&labelColor=000000" alt="Based in Sri Lanka"/>
+<img src="https://img.shields.io/badge/FOCUS-SOFTWARE%20ENGINEERING-FFFFFF?style=flat-square&labelColor=000000" alt="Software Engineering"/>
+<img src="https://img.shields.io/badge/MINDSET-ALWAYS%20BUILDING-FFFFFF?style=flat-square&labelColor=000000" alt="Always Building"/>
 
 </div>
 
@@ -538,9 +538,9 @@ My technology stack covers programming, web development, mobile applications, da
 ### AI & Intelligent Systems
 
 <p>
-<img src="https://img.shields.io/badge/PYTHON-2A1A0E?style=for-the-badge&logo=python&logoColor=F4AE52" alt="Python"/>
-<img src="https://img.shields.io/badge/OLLAMA-6B3216?style=for-the-badge&logo=ollama&logoColor=FEF3E2" alt="Ollama"/>
-<img src="https://img.shields.io/badge/AI%20INTEGRATION-D4621A?style=for-the-badge&logo=openai&logoColor=FEF3E2" alt="AI Integration"/>
+<img src="https://img.shields.io/badge/PYTHON-000000?style=for-the-badge&logo=python&logoColor=FFFFFF" alt="Python"/>
+<img src="https://img.shields.io/badge/OLLAMA-161616?style=for-the-badge&logo=ollama&logoColor=FFFFFF" alt="Ollama"/>
+<img src="https://img.shields.io/badge/AI%20INTEGRATION-FFFFFF?style=for-the-badge&logo=openai&logoColor=FFFFFF" alt="AI Integration"/>
 </p>
 
 - AI API integration
@@ -554,7 +554,7 @@ My technology stack covers programming, web development, mobile applications, da
 
 <p>
 <img src="https://skillicons.dev/icons?i=arduino" alt="Arduino"/>
-<img src="https://img.shields.io/badge/ESP32-2A1A0E?style=for-the-badge&logo=espressif&logoColor=F4AE52" alt="ESP32"/>
+<img src="https://img.shields.io/badge/ESP32-000000?style=for-the-badge&logo=espressif&logoColor=FFFFFF" alt="ESP32"/>
 </p>
 
 - ESP32-based projects
@@ -711,10 +711,10 @@ Across these domains, I focus on:
 
 <br>
 
-<img src="https://img.shields.io/badge/01-ORION-2A1A0E?style=for-the-badge&labelColor=D4621A" alt="ORION"/>
-<img src="https://img.shields.io/badge/02-SENTINELX-2A1A0E?style=for-the-badge&labelColor=D4621A" alt="SentinelX"/>
-<img src="https://img.shields.io/badge/03-AURELIA-2A1A0E?style=for-the-badge&labelColor=D4621A" alt="Aurelia"/>
-<img src="https://img.shields.io/badge/04-COZY%20COMFORT-2A1A0E?style=for-the-badge&labelColor=D4621A" alt="Cozy Comfort"/>
+<img src="https://img.shields.io/badge/01-ORION-000000?style=for-the-badge&labelColor=FFFFFF" alt="ORION"/>
+<img src="https://img.shields.io/badge/02-SENTINELX-000000?style=for-the-badge&labelColor=FFFFFF" alt="SentinelX"/>
+<img src="https://img.shields.io/badge/03-AURELIA-000000?style=for-the-badge&labelColor=FFFFFF" alt="Aurelia"/>
+<img src="https://img.shields.io/badge/04-COZY%20COMFORT-000000?style=for-the-badge&labelColor=FFFFFF" alt="Cozy Comfort"/>
 
 </div>
 
@@ -740,10 +740,10 @@ The project explores how a Python-based application can combine a desktop interf
 **Technology Stack**
 
 <p>
-<img src="https://img.shields.io/badge/PYTHON-2A1A0E?style=flat-square&logo=python&logoColor=F4AE52" alt="Python"/>
-<img src="https://img.shields.io/badge/PYSIDE6-6B3216?style=flat-square&logo=qt&logoColor=FEF3E2" alt="PySide6"/>
-<img src="https://img.shields.io/badge/AI%20APIS-D4621A?style=flat-square&logo=openai&logoColor=FEF3E2" alt="AI APIs"/>
-<img src="https://img.shields.io/badge/OLLAMA-2A1A0E?style=flat-square&logo=ollama&logoColor=F4AE52" alt="Ollama"/>
+<img src="https://img.shields.io/badge/PYTHON-000000?style=flat-square&logo=python&logoColor=FFFFFF" alt="Python"/>
+<img src="https://img.shields.io/badge/PYSIDE6-161616?style=flat-square&logo=qt&logoColor=FFFFFF" alt="PySide6"/>
+<img src="https://img.shields.io/badge/AI%20APIS-FFFFFF?style=flat-square&logo=openai&logoColor=FFFFFF" alt="AI APIs"/>
+<img src="https://img.shields.io/badge/OLLAMA-000000?style=flat-square&logo=ollama&logoColor=FFFFFF" alt="Ollama"/>
 </p>
 
 **Development Focus**
@@ -805,11 +805,11 @@ The concept combines wearable hardware with an Android application to explore ho
 **Hardware & Software**
 
 <p>
-<img src="https://img.shields.io/badge/ESP32-2A1A0E?style=flat-square&logo=espressif&logoColor=F4AE52" alt="ESP32"/>
-<img src="https://img.shields.io/badge/ANDROID%20STUDIO-6B3216?style=flat-square&logo=androidstudio&logoColor=FEF3E2" alt="Android Studio"/>
-<img src="https://img.shields.io/badge/JAVA-D4621A?style=flat-square&logo=openjdk&logoColor=FEF3E2" alt="Java"/>
-<img src="https://img.shields.io/badge/ARDUINO-2A1A0E?style=flat-square&logo=arduino&logoColor=F4AE52" alt="Arduino"/>
-<img src="https://img.shields.io/badge/SQLITE-6B3216?style=flat-square&logo=sqlite&logoColor=FEF3E2" alt="SQLite"/>
+<img src="https://img.shields.io/badge/ESP32-000000?style=flat-square&logo=espressif&logoColor=FFFFFF" alt="ESP32"/>
+<img src="https://img.shields.io/badge/ANDROID%20STUDIO-161616?style=flat-square&logo=androidstudio&logoColor=FFFFFF" alt="Android Studio"/>
+<img src="https://img.shields.io/badge/JAVA-FFFFFF?style=flat-square&logo=openjdk&logoColor=FFFFFF" alt="Java"/>
+<img src="https://img.shields.io/badge/ARDUINO-000000?style=flat-square&logo=arduino&logoColor=FFFFFF" alt="Arduino"/>
+<img src="https://img.shields.io/badge/SQLITE-161616?style=flat-square&logo=sqlite&logoColor=FFFFFF" alt="SQLite"/>
 </p>
 
 **Selected Components**
@@ -884,11 +884,11 @@ The project focuses on connecting important hospital workflows through a digital
 **Technology Direction**
 
 <p>
-<img src="https://img.shields.io/badge/HTML5-2A1A0E?style=flat-square&logo=html5&logoColor=F4AE52" alt="HTML5"/>
-<img src="https://img.shields.io/badge/CSS3-6B3216?style=flat-square&logo=css3&logoColor=FEF3E2" alt="CSS3"/>
-<img src="https://img.shields.io/badge/JAVASCRIPT-D4621A?style=flat-square&logo=javascript&logoColor=FEF3E2" alt="JavaScript"/>
-<img src="https://img.shields.io/badge/C%23-2A1A0E?style=flat-square&logo=csharp&logoColor=F4AE52" alt="C#"/>
-<img src="https://img.shields.io/badge/ASP.NET-6B3216?style=flat-square&logo=dotnet&logoColor=FEF3E2" alt="ASP.NET"/>
+<img src="https://img.shields.io/badge/HTML5-000000?style=flat-square&logo=html5&logoColor=FFFFFF" alt="HTML5"/>
+<img src="https://img.shields.io/badge/CSS3-161616?style=flat-square&logo=css3&logoColor=FFFFFF" alt="CSS3"/>
+<img src="https://img.shields.io/badge/JAVASCRIPT-FFFFFF?style=flat-square&logo=javascript&logoColor=FFFFFF" alt="JavaScript"/>
+<img src="https://img.shields.io/badge/C%23-000000?style=flat-square&logo=csharp&logoColor=FFFFFF" alt="C#"/>
+<img src="https://img.shields.io/badge/ASP.NET-161616?style=flat-square&logo=dotnet&logoColor=FFFFFF" alt="ASP.NET"/>
 </p>
 
 **Engineering Priorities**
@@ -979,11 +979,11 @@ The application is designed to connect inventory, customer orders, restocking, a
 **Technology Stack**
 
 <p>
-<img src="https://img.shields.io/badge/C%23-2A1A0E?style=flat-square&logo=csharp&logoColor=F4AE52" alt="C#"/>
-<img src="https://img.shields.io/badge/ASP.NET-6B3216?style=flat-square&logo=dotnet&logoColor=FEF3E2" alt="ASP.NET"/>
-<img src="https://img.shields.io/badge/ENTITY%20FRAMEWORK-D4621A?style=flat-square&logo=dotnet&logoColor=FEF3E2" alt="Entity Framework"/>
-<img src="https://img.shields.io/badge/SQL%20SERVER-2A1A0E?style=flat-square&logo=microsoftsqlserver&logoColor=F4AE52" alt="SQL Server"/>
-<img src="https://img.shields.io/badge/LOCALDB-6B3216?style=flat-square&logo=microsoftsqlserver&logoColor=FEF3E2" alt="SQL Server LocalDB"/>
+<img src="https://img.shields.io/badge/C%23-000000?style=flat-square&logo=csharp&logoColor=FFFFFF" alt="C#"/>
+<img src="https://img.shields.io/badge/ASP.NET-161616?style=flat-square&logo=dotnet&logoColor=FFFFFF" alt="ASP.NET"/>
+<img src="https://img.shields.io/badge/ENTITY%20FRAMEWORK-FFFFFF?style=flat-square&logo=dotnet&logoColor=FFFFFF" alt="Entity Framework"/>
+<img src="https://img.shields.io/badge/SQL%20SERVER-000000?style=flat-square&logo=microsoftsqlserver&logoColor=FFFFFF" alt="SQL Server"/>
+<img src="https://img.shields.io/badge/LOCALDB-161616?style=flat-square&logo=microsoftsqlserver&logoColor=FFFFFF" alt="SQL Server LocalDB"/>
 </p>
 
 **Engineering Priorities**
@@ -1043,10 +1043,10 @@ LuxeVista is an Android resort booking application concept designed to bring roo
 **Technology Stack**
 
 <p>
-<img src="https://img.shields.io/badge/JAVA-2A1A0E?style=flat-square&logo=openjdk&logoColor=F4AE52" alt="Java"/>
-<img src="https://img.shields.io/badge/ANDROID%20STUDIO-6B3216?style=flat-square&logo=androidstudio&logoColor=FEF3E2" alt="Android Studio"/>
-<img src="https://img.shields.io/badge/SQLITE-D4621A?style=flat-square&logo=sqlite&logoColor=FEF3E2" alt="SQLite"/>
-<img src="https://img.shields.io/badge/MATERIAL%20DESIGN-2A1A0E?style=flat-square&logo=materialdesign&logoColor=F4AE52" alt="Material Design"/>
+<img src="https://img.shields.io/badge/JAVA-000000?style=flat-square&logo=openjdk&logoColor=FFFFFF" alt="Java"/>
+<img src="https://img.shields.io/badge/ANDROID%20STUDIO-161616?style=flat-square&logo=androidstudio&logoColor=FFFFFF" alt="Android Studio"/>
+<img src="https://img.shields.io/badge/SQLITE-FFFFFF?style=flat-square&logo=sqlite&logoColor=FFFFFF" alt="SQLite"/>
+<img src="https://img.shields.io/badge/MATERIAL%20DESIGN-000000?style=flat-square&logo=materialdesign&logoColor=FFFFFF" alt="Material Design"/>
 </p>
 
 **Engineering Focus**
@@ -1090,10 +1090,10 @@ For project-specific details, visit my [GitHub repositories](https://github.com/
 
 <br>
 
-<img src="https://img.shields.io/badge/01-MINIMAL-2A1A0E?style=for-the-badge&labelColor=D4621A" alt="Minimal"/>
-<img src="https://img.shields.io/badge/02-RESPONSIVE-2A1A0E?style=for-the-badge&labelColor=D4621A" alt="Responsive"/>
-<img src="https://img.shields.io/badge/03-INTERACTIVE-2A1A0E?style=for-the-badge&labelColor=D4621A" alt="Interactive"/>
-<img src="https://img.shields.io/badge/04-PURPOSEFUL-2A1A0E?style=for-the-badge&labelColor=D4621A" alt="Purposeful"/>
+<img src="https://img.shields.io/badge/01-MINIMAL-000000?style=for-the-badge&labelColor=FFFFFF" alt="Minimal"/>
+<img src="https://img.shields.io/badge/02-RESPONSIVE-000000?style=for-the-badge&labelColor=FFFFFF" alt="Responsive"/>
+<img src="https://img.shields.io/badge/03-INTERACTIVE-000000?style=for-the-badge&labelColor=FFFFFF" alt="Interactive"/>
+<img src="https://img.shields.io/badge/04-PURPOSEFUL-000000?style=for-the-badge&labelColor=FFFFFF" alt="Purposeful"/>
 
 </div>
 
@@ -1160,13 +1160,13 @@ Every major feature should support a meaningful user or business requirement.
 
 ### My GitHub at a Glance
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Sadev-Pahasara&show_icons=true&hide_border=true&bg_color=2A1A0E&title_color=F4AE52&text_color=FEF3E2&icon_color=D4621A&include_all_commits=true&count_private=true&rank_icon=github" alt="GitHub Statistics"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Sadev-Pahasara&show_icons=true&hide_border=true&bg_color=000000&title_color=FFFFFF&text_color=FFFFFF&icon_color=FFFFFF&include_all_commits=true&count_private=true&rank_icon=github" alt="GitHub Statistics"/>
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sadev-Pahasara&layout=compact&hide_border=true&bg_color=2A1A0E&title_color=F4AE52&text_color=FEF3E2&langs_count=8" alt="Most Used Languages"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sadev-Pahasara&layout=compact&hide_border=true&bg_color=000000&title_color=FFFFFF&text_color=FFFFFF&langs_count=8" alt="Most Used Languages"/>
 
 <br><br>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=Sadev-Pahasara&background=2A1A0E&ring=F4AE52&fire=D4621A&currStreakLabel=F4AE52&sideLabels=FEF3E2&currStreakNum=FEF3E2&sideNums=FEF3E2&dates=F4AE52&hide_border=true&mode=weekly" alt="GitHub Contribution Streak"/>
+<img width="75%" src="https://streak-stats.demolab.com?user=Sadev-Pahasara&background=000000&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=FFFFFF&hide_border=true&mode=weekly" alt="GitHub Contribution Streak"/>
 
 </div>
 
@@ -1191,7 +1191,7 @@ Every major feature should support a meaningful user or business requirement.
 <br>
 
 <a href="https://github.com/Sadev-Pahasara?tab=repositories">
-  <img src="https://img.shields.io/badge/EXPLORE%20MY%20CODE-D4621A?style=for-the-badge&logo=github&logoColor=FEF3E2" alt="Explore Code"/>
+  <img src="https://img.shields.io/badge/EXPLORE%20MY%20CODE-FFFFFF?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Explore Code"/>
 </a>
 
 </div>
@@ -1371,21 +1371,21 @@ I'm interested in software development, creative problem-solving, technology exp
 <br>
 
 <a href="https://github.com/Sadev-Pahasara">
-  <img src="https://img.shields.io/badge/GITHUB-2A1A0E?style=for-the-badge&logo=github&logoColor=F4AE52" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub"/>
 </a>
 <a href="https://github.com/Sadev-Pahasara?tab=repositories">
-  <img src="https://img.shields.io/badge/PROJECTS-6B3216?style=for-the-badge&logo=github&logoColor=FEF3E2" alt="Projects"/>
+  <img src="https://img.shields.io/badge/PROJECTS-161616?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Projects"/>
 </a>
 <a href="https://sadev-pahasara.github.io/Myportfolio/">
-  <img src="https://img.shields.io/badge/PORTFOLIO-D4621A?style=for-the-badge&logo=googlechrome&logoColor=FEF3E2" alt="Portfolio Website"/>
+  <img src="https://img.shields.io/badge/PORTFOLIO-FFFFFF?style=for-the-badge&logo=googlechrome&logoColor=FFFFFF" alt="Portfolio Website"/>
 </a>
 <a href="https://www.linkedin.com/">
-  <img src="https://img.shields.io/badge/LINKEDIN-2A1A0E?style=for-the-badge&logo=linkedin&logoColor=F4AE52" alt="LinkedIn"/>
+  <img src="https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge&logo=linkedin&logoColor=FFFFFF" alt="LinkedIn"/>
 </a>
 
 <br><br>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=900&color=F4AE52&center=true&vCenter=true&width=700&lines=Design.+Develop.+Create.;Ideas+deserve+great+execution.;Always+learning.+Always+building.;Let's+build+something+meaningful." alt="Closing Message"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=900&color=FFFFFF&center=true&vCenter=true&width=700&lines=Design.+Develop.+Create.;Ideas+deserve+great+execution.;Always+learning.+Always+building.;Let's+build+something+meaningful." alt="Closing Message"/>
 
 <br>
 
@@ -1399,7 +1399,7 @@ I'm interested in software development, creative problem-solving, technology exp
 
 <br>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:D4621A,50:6B3216,100:2A1A0E&height=150&section=footer" alt="Warm Editorial Footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FFFFFF,50:161616,100:000000&height=150&section=footer" alt="Warm Editorial Footer"/>
 
 </div>
 
