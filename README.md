@@ -7,7 +7,7 @@
 <div align="center">
 
 <a href="https://github.com/Sadev-Pahasara">
-  <img width="100%" src="src/ezo.gif" alt="Sadev Pahasara Animated Header"/>
+  <img width="100%" src="src/ezo2.gif" alt="Sadev Pahasara Animated Header"/>
 </a>
 
 <br>
@@ -22,7 +22,7 @@
 <a href="https://github.com/Sadev-Pahasara?tab=repositories">
   <img src="https://img.shields.io/badge/EXPLORE%20PROJECTS-FFFFFF?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Explore Projects"/>
 </a>
-<img src="https://komarev.com/ghpvc/?username=Sadev-Pahasara&label=PROFILE%20VIEWS&color=FFFFFF&style=for-the-badge" alt="Profile Views"/>
+<img src="https://komarev.com/ghpvc/?username=Sadev-Pahasara&label=PROFILE%20VIEWS&color=000000&style=for-the-badge" alt="Profile Views"/>
 
 <br><br>
 
