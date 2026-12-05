@@ -14,7 +14,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=FFFFFF&center=true&vCenter=true&width=760&lines=Full+Stack+Developer;UI%2FUX+Designer;Game+Developer;Software+Engineering+Student;Building+Modern+Digital+Experiences;Turning+Ideas+Into+Real+Applications;Learning+Today.+Engineering+Tomorrow." alt="Animated introduction"/>
 
-<br><br>
+<br>
 
 <a href="https://github.com/Sadev-Pahasara">
   <img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub"/>
@@ -24,13 +24,13 @@
 </a>
 <img src="https://komarev.com/ghpvc/?username=Sadev-Pahasara&label=PROFILE%20VIEWS&color=000000&style=for-the-badge" alt="Profile Views"/>
 
-<br><br>
+<br>
 
 **`DESIGN` &nbsp; / &nbsp; `DEVELOP` &nbsp; / &nbsp; `INNOVATE`**
 
 *Design it. Build it. Make it memorable.*
 
-<br>
+<br><br>
 
 <img src="https://img.shields.io/badge/BASED%20IN-SRI%20LANKA-161616?style=flat-square&labelColor=000000" alt="Based in Sri Lanka"/>
 <img src="https://img.shields.io/badge/FOCUS-SOFTWARE%20ENGINEERING-FFFFFF?style=flat-square&labelColor=000000" alt="Software Engineering"/>
