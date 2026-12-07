@@ -759,8 +759,8 @@ The project explores how a Python-based application can combine a desktop interf
 
 ```text
 ┌───────────────────────────────┐
-│       Desktop Interface        │
-│          Python / Qt           │
+│       Desktop Interface       │
+│          Python / Qt          │
 └───────────────┬───────────────┘
                 │
                 ▼
