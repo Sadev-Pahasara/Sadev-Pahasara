@@ -12,7 +12,7 @@
 
 <br>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=FFFFFF&center=true&vCenter=true&width=760&lines=Full+Stack+Developer;UI%2FUX+Designer;Game+Developer;Software+Engineering+Student;Building+Modern+Digital+Experiences;Turning+Ideas+Into+Real+Applications;Learning+Today.+Engineering+Tomorrow." alt="Animated introduction"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=FFFFFF&center=true&vCenter=true&width=760&lines=Full+Stack+Developer;UI%2FUX+Designer;Game+Developer;Software+Engineering+Student;Building+Modern+Digital+Experiences;Turning+Ideas+Into+Real+Applications;Engineering+Digital+Products+in+2027;Learning+Today.+Building+Tomorrow." alt="Animated introduction"/>
 
 <br>
 
@@ -346,16 +346,16 @@ Developed practical and theoretical knowledge in software engineering, applicati
 
 🚀
 
-**November 2026**
+**2026–Present**
 
 </td>
 <td width="82%" valign="top">
 
 ### BSc in Software Engineering
 
-**ICBT Campus / Degree Programme**
+**ICBT Campus / Degree Programme · 2026–Present**
 
-My next academic milestone is advancing my knowledge of software engineering, system architecture, application development, and modern computing technologies.
+Currently progressing through my BSc studies, strengthening my knowledge of software engineering, system architecture, application development, and modern computing technologies.
 
 **Areas of continued development:**
 
@@ -372,7 +372,7 @@ My next academic milestone is advancing my knowledge of software engineering, sy
 
 ---
 
-## `04` — Currently Exploring
+## `04` — Current Focus · 2027
 
 <div align="center">
 
@@ -428,15 +428,15 @@ Connected Systems
 
 </div>
 
-### Current Learning Priorities
+### Current Learning Priorities · 2027
 
-- Improving software architecture and code organization.
-- Developing reliable database-driven applications.
-- Building responsive and accessible interfaces.
+- Building and refining modern full-stack applications with React and Next.js.
+- Improving software architecture, code organization, and maintainability.
+- Developing reliable database-driven applications and practical backend workflows.
+- Creating polished, responsive interfaces with purposeful motion and interaction.
 - Exploring Python-based AI assistants and local language models.
-- Connecting Android applications with hardware projects.
-- Improving application performance, testing, and debugging.
-- Expanding practical experience through independent and academic projects.
+- Improving deployment, hosting, performance, testing, and debugging workflows.
+- Expanding practical experience through independent, academic, and real-world website projects.
 
 ---
 
@@ -1065,6 +1065,11 @@ My wider development portfolio also includes projects and explorations in:
 
 | Project | Focus |
 |:---|:---|
+| COREVEX | Multi-vendor computer hardware and technology marketplace |
+| Ceylon Polymer Website | Corporate website rebuild with a modern, interactive interface |
+| Camellia 28 Website | Hospitality and restaurant website experience |
+| Tourism Website & Trip Planner | Travel discovery and custom trip-planning experience |
+| Cinematic Hotel Website | Premium hospitality website design and development |
 | Nugelanda School LMS | Combined learning and school management system |
 | SkillPro Institute LMS | Learning management and educational workflows |
 | KMC Management System | Management application development |
@@ -1213,7 +1218,7 @@ My goals include:
 
 ---
 
-## `11` — Development Journey
+## `11` — Development Journey · 2024–2027
 
 <div align="center">
 
@@ -1257,7 +1262,7 @@ UI / UX Design
 
 🚀
 
-**BUILDING & EXPLORING**
+**EXPANDING & ENGINEERING**
 
 Software Engineering
 
@@ -1268,6 +1273,23 @@ IoT Systems
 Advanced Application Concepts
 
 </td>
+<td align="center" width="33%">
+
+### `2027`
+
+✨
+
+**BUILDING WITH PURPOSE**
+
+Full-Stack Web Applications
+
+Next.js & React Projects
+
+Real-World Digital Experiences
+
+Product & Platform Development
+
+</td>
 </tr>
 </table>
 
@@ -1275,7 +1297,7 @@ Advanced Application Concepts
 
 <div align="center">
 
-**Learn → Experiment → Build → Improve → Repeat**
+**Learn → Design → Engineer → Build → Improve**
 
 <br>
 
